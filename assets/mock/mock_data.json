@@ -1,0 +1,305 @@
+{
+  "restaurant": [
+    {
+      "name": "Burger King",
+      "price": "$25",
+      "location": "Tashkent City",
+      "image": "https://changeupinc.com/wp-content/uploads/2024/03/Website-Header-1-1.png",
+      "time": "20-30 min",
+      "foods": [
+        "Whopper - 42,000",
+        "Cheeseburger - 28,000",
+        "Chicken Fries - 25,000",
+        "Onion Rings - 18,000",
+        "BK King - 45,000",
+        "Double Cheese - 32,000"
+      ]
+    },
+    {
+      "name": "KFC",
+      "price": "$30",
+      "location": "Chilonzor, Tashkent",
+      "image": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/blt83de2fed0e79e483/6724d28a0469111439e04590/KFC_20original_20prototype.png?width=1280&auto=webp&quality=80&format=jpg&disable=upscale",
+      "time": "15-25 min",
+      "foods": [
+        "Zinger Burger - 36,000",
+        "Twister - 33,000",
+        "Hot Wings - 22,000",
+        "Chicken Bucket - 55,000",
+        "French Fries - 15,000",
+        "Coleslaw - 10,000"
+      ]
+    },
+    {
+      "name": "Domino's Pizza",
+      "price": "$40",
+      "location": "Mirzo Ulug‘bek, Tashkent",
+      "image": "https://media.istockphoto.com/id/1232085636/photo/dominos-pizza-restaurant-amid-social-distancing-rules-dominos-is-offering-pick-up-and.jpg?s=612x612&w=0&k=20&c=QEEgANy4nJWEK4WkUuCRQC7XH9Yk_IAYnfEqeZ56COc=",
+      "time": "25-35 min",
+      "foods": [
+        "Pepperoni - 68,000",
+        "Cheese Pizza - 55,000",
+        "Veggie Pizza - 60,000",
+        "Chicken Ranch - 72,000",
+        "Mix Combo - 85,000",
+        "Spicy Chicken - 45,000"
+      ]
+    },
+    {
+      "name": "Papa John's",
+      "price": "$45",
+      "location": "Yakkasaroy, Tashkent",
+      "image": "https://media.bizj.us/view/img/12147443/exterior-papa-johns-restaurant-design*1200xx1920-1080-0-0.png",
+      "time": "20-30 min",
+      "foods": [
+        "Super Papa - 78,000",
+        "Chicken BBQ - 70,000",
+        "Pepperoni - 65,000",
+        "Garden Fresh - 60,000",
+        "Cheesy Bread - 30,000",
+        "Chicken Poppers - 35,000"
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "price": "$35",
+      "location": "Next Mall, Tashkent",
+      "image": "https://p.turbosquid.com/ts-thumb/Zg/64u7qK/Fo/1/png/1708577824/1920x1080/fit_q87/ff530d605f6ea2f75e88536f55129fd6f38764b4/1.jpg",
+      "time": "10-20 min",
+      "foods": [
+        "Big Mac - 35,000",
+        "McNuggets - 30,000",
+        "McChicken - 29,000",
+        "French Fries - 14,000",
+        "Fish Burger - 32,000",
+        "Apple Pie - 10,000"
+      ]
+    },
+    {
+      "name": "Chopar Pizza",
+      "price": "$40",
+      "location": "Sergeli, Tashkent",
+      "image": "https://img.freepik.com/premium-psd/png-cozy-pizza-shop-with-outdoor-seating-dusk_888418-77483.jpg",
+      "time": "20-30 min",
+      "foods": [
+        "Molgo‘y Pizza - 55,000",
+        "Pepperoni - 58,000",
+        "Burger Pizza - 62,000",
+        "Qazi Pizza - 70,000",
+        "Hot Mix - 65,000",
+        "Cheese Pizza - 45,000"
+      ]
+    },
+    {
+      "name": "Evos",
+      "price": "$20",
+      "location": "Chilonzor 24",
+      "image": "https://myday.uz/images/gallery/79922.jpg",
+      "time": "10-20 min",
+      "foods": [
+        "Lavash - 25,000",
+        "Klab-Sendvich - 28,000",
+        "Shaurma - 23,000",
+        "Hot-Dog - 15,000",
+        "Kartoshka Fri - 12,000",
+        "Donar Box - 30,000"
+      ]
+    },
+    {
+      "name": "Oqtepa Lavash",
+      "price": "$15",
+      "location": "Beruniy, Tashkent",
+      "image": "https://cc.oqtepalavash.uz/api/image/res-f0db36a2-cc78-4d65-a0aa-16dc446804bd.jpg",
+      "time": "15-25 min",
+      "foods": [
+        "Lavash Classic - 21,000",
+        "Big Lavash - 28,000",
+        "Shaurma - 26,000",
+        "Hot-Dog - 14,000",
+        "Double Cheese Lavash - 32,000",
+        "Fri - 11,000"
+      ]
+    },
+    {
+      "name": "Bellissimo Pizza",
+      "price": "$45",
+      "location": "Minor, Tashkent",
+      "image": "https://franchiseinfo.uz/wp-content/uploads/sites/6/2025/06/Bellissimo-Pizza_I-600x336.jpeg",
+      "time": "25-35 min",
+      "foods": [
+        "4 Cheese - 72,000",
+        "BBQ Chicken - 78,000",
+        "Margherita - 60,000",
+        "Pepperoni - 70,000",
+        "Tovuqli Pizza - 68,000",
+        "Spinach Pizza - 62,000"
+      ]
+    },
+    {
+      "name": "Assorti Cafe",
+      "price": "$60",
+      "location": "Mega Planet, Tashkent",
+      "image": "https://assorti.kg/media/CACHE/images/uploads/restaurant/covers/fasad_j0qOQst/af6e4465fc7c67a91283296a15d66596.jpg",
+      "time": "25-40 min",
+      "foods": [
+        "Steak - 110,000",
+        "Caesar Salad - 55,000",
+        "Chicken Grill - 70,000",
+        "Soup - 35,000",
+        "Pasta - 55,000",
+        "Fish Fillet - 90,000"
+      ]
+    },
+    {
+      "name": "Yaponamama",
+      "price": "$65",
+      "location": "Broadway, Tashkent",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/38/ea/b9/the-first-sushi-point.jpg?w=900&h=500&s=1",
+      "time": "30-45 min",
+      "foods": [
+        "Ramen - 65,000",
+        "Philadelphia Roll - 85,000",
+        "California Roll - 80,000",
+        "Sushi Set - 140,000",
+        "Tempura - 60,000",
+        "Udon - 55,000"
+      ]
+    },
+    {
+      "name": "Sushi Time",
+      "price": "$50",
+      "location": "Magic City, Tashkent",
+      "image": "https://resto.uz/data/resto/41/4022/sushi-time-2724.jpg",
+      "time": "20-30 min",
+      "foods": [
+        "Tempura - 55,000",
+        "Philadelphia Roll - 82,000",
+        "Dragon Roll - 90,000",
+        "Miso Soup - 28,000",
+        "Tuna Roll - 75,000",
+        "Nigiri - 65,000"
+      ]
+    },
+
+    {
+      "name": "Max Way",
+      "price": "$16",
+      "location": "Sergeli Mega Mall",
+      "image": "https://maxway.uz/_next/static/media/maxwayAbout.919e5dfe.png",
+      "time": "15-25 min",
+      "foods": [
+        "Chicken Combo - 35,000",
+        "Strips - 28,000",
+        "Burger - 22,000",
+        "Fries - 12,000",
+        "Hot-Dog - 14,000",
+        "Box Meal - 36,000"
+      ]
+    },
+    {
+      "name": "Street 77",
+      "price": "$25",
+      "location": "Parkent Street",
+      "image": "https://repost.uz/storage/uploads/file_5dc012d3158464.177462491572868819.jpg",
+      "time": "20-30 min",
+      "foods": [
+        "Burger 77 - 38,000",
+        "Cheese Hot-Dog - 20,000",
+        "Fries - 12,000",
+        "Wrap 77 - 32,000",
+        "Chicken Taco - 30,000",
+        "Nuggets - 18,000"
+      ]
+    },
+    {
+      "name": "Caravan",
+      "price": "$40",
+      "location": "Old City, Tashkent",
+      "image": "https://static.where-e.com/Germany/Hessen/Darmstadt/Restaurant-Caravan_a130dd0c50feb0989343d37be1a7cbc5.jpg",
+      "time": "30-45 min",
+      "foods": [
+        "Plov - 40,000",
+        "Shashlik - 55,000",
+        "Mastava - 30,000",
+        "Lagman - 35,000",
+        "Somsa - 12,000",
+        "Qozon Kabob - 65,000"
+      ]
+    },
+    {
+      "name": "Samarqand Osh",
+      "price": "$34",
+      "location": "Samarqand Darvoza Mall",
+      "image": "https://www.mdktravel.com/uploads/images/places/600/tBJCvdxVw2mo.jpg",
+      "time": "25-40 min",
+      "foods": [
+        "Osh - 35,000",
+        "Suzma - 10,000",
+        "Kabob - 40,000",
+        "Somsa - 8,000",
+        "Salat Achichuk - 6,000",
+        "Shorva - 25,000"
+      ]
+    },
+    {
+      "name": "Bistro Cafe",
+      "price": "$45",
+      "location": "Alisher Navoiy Metro",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/c7/e9/12/caption.jpg?w=1100&h=1100&s=1",
+      "time": "20-30 min",
+      "foods": [
+        "Pasta - 45,000",
+        "Chicken Steak - 55,000",
+        "Soup Cream - 28,000",
+        "Salad - 20,000",
+        "Sandwich - 25,000",
+        "Pizza - 50,000"
+      ]
+    },
+    {
+      "name": "Tandoori House",
+      "price": "$45",
+      "location": "Buyuk Ipak Yo‘li",
+      "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/d0/98/15/classic-indian-restaurant.jpg?w=600&h=400&s=1",
+      "time": "25-35 min",
+      "foods": [
+        "Tandoori Chicken - 65,000",
+        "Naan - 8,000",
+        "Biryani - 55,000",
+        "Kebab - 45,000",
+        "Masala Curry - 40,000",
+        "Vegetable Rice - 30,000"
+      ]
+    },
+    {
+      "name": "La Piazza",
+      "price": "$50",
+      "location": "Tashkent City Mall",
+      "image": "https://media-cdn.tripadvisor.com/media/photo-s/04/15/4d/de/welcome-to-la-piazza.jpg",
+      "time": "30-45 min",
+      "foods": [
+        "Italian Pizza - 85,000",
+        "Pasta Carbonara - 70,000",
+        "Lasagna - 75,000",
+        "Bruschetta - 35,000",
+        "Chicken Alfredo - 80,000",
+        "Mushroom Soup - 40,000"
+      ]
+    },
+    {
+      "name": "Coffee Box",
+      "price": "$10",
+      "location": "Mirabad Street",
+      "image": "https://www.cofbx.com/wp-content/uploads/2025/01/cropped-Cover-Photo-with-Logo-2.png",
+      "time": "10-15 min",
+      "foods": [
+        "Latte - 18,000",
+        "Cappuccino - 17,000",
+        "Croissant - 10,000",
+        "Donut - 8,000",
+        "Chocolate Cake - 15,000",
+        "Hot Chocolate - 14,000"
+      ]
+    }
+  ]
+}
